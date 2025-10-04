@@ -1,0 +1,14 @@
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\bin\Debug\net8.0\Basic_To_Advance Asp.net.exe
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\bin\Debug\net8.0\Basic_To_Advance Asp.net.deps.json
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\bin\Debug\net8.0\Basic_To_Advance Asp.net.runtimeconfig.json
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\bin\Debug\net8.0\Basic_To_Advance Asp.net.dll
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\bin\Debug\net8.0\Basic_To_Advance Asp.net.pdb
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\obj\Debug\net8.0\Basic_To_Advance Asp.net.GeneratedMSBuildEditorConfig.editorconfig
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\obj\Debug\net8.0\Basic_To_Advance Asp.net.AssemblyInfoInputs.cache
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\obj\Debug\net8.0\Basic_To_Advance Asp.net.AssemblyInfo.cs
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\obj\Debug\net8.0\Basic_To_Advance Asp.net.csproj.CoreCompileInputs.cache
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\obj\Debug\net8.0\Basic_To_Advance Asp.net.dll
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\obj\Debug\net8.0\refint\Basic_To_Advance Asp.net.dll
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\obj\Debug\net8.0\Basic_To_Advance Asp.net.pdb
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\obj\Debug\net8.0\Basic_To_Advance Asp.net.genruntimeconfig.cache
+E:\Basic To Advance C# And Asp.net\Basic_To_Advance Asp.net\Basic_To_Advance Asp.net\obj\Debug\net8.0\ref\Basic_To_Advance Asp.net.dll
